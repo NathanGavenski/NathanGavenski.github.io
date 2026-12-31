@@ -1,5 +1,32 @@
 {
     "publications": [{
+            "title": "Experience as Context: In-Context Inverse Dynamics Models for Imitation from Observation",
+            "authors": "Monteiro, Juarez; Gavenski, Nathan; Loures, Clarissa Lima; Garcia, Luis Paulo Faina; Azevedo, Francisco Galuppo; Rodrigues, Odinaldo; and Veloso, Adriano",
+            "conference": "In Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems",
+            "year": "AAMAS 2027",
+            "bibtex": "@inproceedings{monteiro2027experience,\n\ttitle={Experience as Context: In-Context Inverse Dynamics Models for Imitation from Observation},\n\tauthor={Monteiro, Juarez and Gavenski, Nathan and Loures, Clarissa Lima and Garcia, Luis Paulo Faina and Azevedo, Francisco Galuppo and Rodrigues, Odinaldo and Veloso, Adriano},\n\tbooktitle={Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems},\n\taddress={Hanoi, Vietnam},\n\tyear={2027},\n\turl={https://openreview.net/forum?id=ExhzxUGT2n}\n}",
+            "pdf": "https://openreview.net/forum?id=ExhzxUGT2n",
+            "github": "",
+            "tags": ["imitation learning", "conference"]
+        },{
+            "title": "ASK in the Dark: Uncertainty-Gated LLM Assistance under Partial Observability",
+            "authors": "Monteiro, Juarez; Gavenski, Nathan; Lima, Guilherme Drummond; Azevedo, Francisco Galuppo; Rodrigues, Odinaldo; and Veloso, Adriano",
+            "conference": "Joint Workshop on Planning for Complex Real-World Applications (CAIPI) and Bridging the Gap Between AI Planning and (Reinforcement) Learning (PRL), co-located with IJCAI-ECAI 2026",
+            "year": "IJCAI-ECAI 2026 Workshop",
+            "bibtex": "@inproceedings{monteiro2026askdark,\n\ttitle={ASK in the Dark: Uncertainty-Gated {LLM} Assistance under Partial Observability},\n\tauthor={Monteiro, Juarez and Gavenski, Nathan and Lima, Guilherme Drummond and Azevedo, Francisco Galuppo and Rodrigues, Odinaldo and Veloso, Adriano},\n\tbooktitle={Joint Workshop on Planning for Complex Real-World Applications (CAIPI) and Bridging the Gap Between {AI} Planning and (Reinforcement) Learning (PRL), co-located with {IJCAI-ECAI} 2026},\n\taddress={Bremen, Germany},\n\tyear={2026},\n\turl={https://arxiv.org/abs/2607.02686}\n}",
+            "pdf": "https://arxiv.org/abs/2607.02686",
+            "github": "",
+            "tags": ["reinforcement learning", "planning", "language models", "workshop"]
+        },{
+            "title": "When in Doubt, Plan It Out: Committed Small Language Model Deliberation for Reactive Reinforcement Learning",
+            "authors": "Gavenski, Nathan; Monteiro, Juarez; Galuppo, Francisco; Veloso, Adriano; and Rodrigues, Odinaldo",
+            "conference": "4th Workshop on Planning in the Era of LLMs (LM4Plan), co-located with ICML 2026",
+            "year": "ICML 2026 Workshop",
+            "bibtex": "@inproceedings{gavenski2026when,\n\ttitle={When in Doubt, Plan It Out: Committed Small Language Model Deliberation for Reactive Reinforcement Learning},\n\tauthor={Gavenski, Nathan and Monteiro, Juarez and Galuppo, Francisco and Veloso, Adriano and Rodrigues, Odinaldo},\n\tbooktitle={4th Workshop on Planning in the Era of {LLM}s (LM4Plan), co-located with {ICML} 2026},\n\taddress={Seoul, Republic of Korea},\n\tyear={2026},\n\turl={https://openreview.net/forum?id=dlWENh3Zqg}\n}",
+            "pdf": "https://kclpure.kcl.ac.uk/portal/en/publications/when-in-doubt-plan-it-out-committed-small-language-model-delibera/",
+            "github": "",
+            "tags": ["reinforcement learning", "planning", "language models", "workshop"]
+        },{
             "title": "Online Goal Recognition using Path Signature and Dynamic Time Warping",
             "authors": "Tesch, Douglas; Gavenski, Nathan; Amado, Leonardo; Rodrigues, Odinaldo; and Meneguzzi, Felipe",
             "conference": "In Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence",
@@ -13,10 +40,19 @@
             "authors": "Monteiro, Juarez; Gavenski, Nathan; Zuin, Gianlucca; and Veloso, Adriano",
             "conference": "In Proceedings of the International Joint Conference on Neural Networks",
             "year": "IJCNN 2026",
-            "bibtex": "@inproceedings{monteiro2026when,\n\ttitle={When to ASK: Uncertainty-Gated Language Assistance for Reinforcement Learning},\n\tauthor={Juarez Monteiro and Nathan Gavenski and Gianlucca Zuin and Adriano Veloso},\n\tbooktitle={2026 International Joint Conference on Neural Networks (IJCNN)},\n\tyear={2026},\n\turl={https://attend.ieee.org/wcci-2026/}\n}",
+            "bibtex": "@inproceedings{monteiro2026when,\n\ttitle={When to ASK: Uncertainty-Gated Language Assistance for Reinforcement Learning},\n\tauthor={Juarez Monteiro and Nathan Gavenski and Gianlucca Zuin and Adriano Veloso},\n\tbooktitle={2026 International Joint Conference on Neural Networks (IJCNN)},\n\taddress={Maastricht, The Netherlands},\n\tpublisher={IEEE},\n\tyear={2026},\n\turl={https://arxiv.org/abs/2604.02226}\n}",
             "pdf": "https://kclpure.kcl.ac.uk/portal/en/publications/when-to-ask-uncertainty-gated-language-assistance-for-reinforceme/", 
             "github": "https://github.com/jrzmnt/ask-rl",
             "tags": ["reinforcement learning", "generalisation", "conference", "language models"]
+        },{
+            "title": "Zero-Shot Goal Recognition with Large Language Models",
+            "authors": "Gusmao, Kin; Gavenski, Nathan; Oren, Nir; and Meneguzzi, Felipe",
+            "conference": "Under review",
+            "year": "2026",
+            "bibtex": "@article{gusmao2026zeroshot,\n\ttitle={Zero-Shot Goal Recognition with Large Language Models},\n\tauthor={Gusmao, Kin and Gavenski, Nathan and Oren, Nir and Meneguzzi, Felipe},\n\tjournal={arXiv preprint arXiv:2605.15333},\n\tyear={2026},\n\turl={https://arxiv.org/abs/2605.15333}\n}",
+            "pdf": "https://arxiv.org/abs/2605.15333",
+            "github": "",
+            "tags": ["goal recognition", "language models", "preprint"]
         },{
             "title": "Beyond Mimicry: Toward Lifelong Adaptability in Imitation Learning",
             "authors": "Gavenski, Nathan; Meneguzzi, Felipe; and Rodrigues, Odinaldo",
@@ -82,7 +118,7 @@
         {
             "title": "Imitation Learning: A Survey of Learning Methods, Environments and Metrics",
             "authors": "Gavenski, Nathan; Rodrigues, Odinaldo; and Luck, Michael",
-            "conference": "Under review",
+            "conference": "Under review at ACM Computing Surveys",
             "year": "2024",
             "bibtex": "@article{gavenski2024imitation,\n  title={Imitation Learning: A Survey of Learning Methods, Environments and Metrics},\n  author={Gavenski, Nathan and Rodrigues, Odinaldo and Luck, Michael},\n  journal={arXiv preprint arXiv:2404.19456},\n  year={2024}\n}",
             "pdf": "https://arxiv.org/abs/2404.19456",
@@ -102,7 +138,7 @@
         {
             "title": "Self-Supervised Adversarial Imitation Learning",
             "authors": "Monteiro, Juarez; Gavenski, Nathan; Meneguzzi, Felipe; and Barros, Rodrigo C.",
-            "conference": "In Proceedings of the 35rd International Joint Conference on Neural Networks",
+            "conference": "In Proceedings of the International Joint Conference on Neural Networks",
             "year": "IJCNN 2023",
             "bibtex": "@misc{monteiro2023selfsupervised,\n\ttitle={Self-Supervised Adversarial Imitation Learning},\n\tauthor={Juarez Monteiro and Nathan Gavenski and Felipe Meneguzzi and Rodrigo C. Barros},\n\tyear={2023},\n\teprint={2304.10914},\n\tarchivePrefix={arXiv},\nprimaryClass={cs.LG}\n}",
             "pdf": "https://arxiv.org/pdf/2304.10914.pdf",
@@ -110,12 +146,12 @@
             "tags": ["imitation learning", "self-supervised learning", "agentic", "conference"]
         },
         {
-            "title": "Debiasing Methods for Fairer Neural Models in Vision and Language Research: A Survey",
+            "title": "Fairness in Deep Learning: A Survey on Vision and Language Research",
             "authors": "Parraga, Otávio; More, Martin D.; Oliveira, Christian M.; Gavenski, Nathan S.; Kupssinskü, Lucas S.; Medronha, Adilson; Moura, Luis V.; Simões, Gabriel S.; Barros, Rodrigo C.",
-            "conference": "ACM Computing Surveys - Special Issue on Trustworthy AI",
-            "year": "2022",
-            "bibtex": "@misc{https://doi.org/10.48550/arxiv.2211.05617,\n\tdoi = {10.48550/ARXIV.2211.05617},\n\turl = {https://arxiv.org/abs/2211.05617},\n\tauthor = {Parraga, Otávio and More, Martin D. and Oliveira, Christian M. and Gavenski, Nathan S. and Kupssinskü, Lucas S. and Medronha, Adilson and Moura, Luis V. and Simões, Gabriel S. and Barros, Rodrigo C.},\n            keywords = {Machine Learning (cs.LG), Artificial Intelligence (cs.AI), Computation and Language (cs.CL), Computer Vision and Pattern Recognition (cs.CV), Computers and Society (cs.CY), FOS: Computer and information sciences, FOS: Computer and information sciences},\n            title = {Debiasing Methods for Fairer Neural Models in Vision and Language Research: A Survey},\n            publisher = {arXiv},\n            year = {2022},\n\tcopyright = {Creative Commons Attribution 4.0 International}\n}",
-            "pdf": "https://arxiv.org/pdf/2211.05617.pdf",
+            "conference": "ACM Computing Surveys, vol. 57, no. 6",
+            "year": "CSUR 2025",
+            "bibtex": "@article{parraga2025fairness,\n\ttitle={Fairness in Deep Learning: A Survey on Vision and Language Research},\n\tauthor={Parraga, Ot{\\'a}vio and More, Martin D. and Oliveira, Christian M. and Gavenski, Nathan S. and Kupssinski{\\\"u}, Lucas S. and Medronha, Adilson and Moura, Luis V. and Sim{\\~o}es, Gabriel S. and Barros, Rodrigo C.},\n\tjournal={ACM Computing Surveys},\n\tvolume={57},\n\tnumber={6},\n\tarticleno={138},\n\tpages={138:1--138:40},\n\tyear={2025},\n\tdoi={10.1145/3637549}\n}",
+            "pdf": "https://doi.org/10.1145/3637549",
             "github": "",
             "tags": ["fairness", "survey", "journal", "deep learning"]
         },
@@ -130,11 +166,11 @@
             "tags": ["imitation learning", "area study", "conference"]
         },
         {
-            "title": "Artificial intelligence to predict the risk of mechanical ventilation in cases of severe COVID-19",
+            "title": "Artificial Intelligence to Predict the Need for Mechanical Ventilation in Cases of Severe COVID-19",
             "authors": "de Godoy, Mariana F.; Chatkin, José M.; Rodrigues, Rosana; Forte, Gabriele C.; Marchiori, Edson; Gavenski, Nathan; Barros, Rodrigo C. and Hochhegger, Bruno.",
-            "conference": "Radiologia Brasileira",
-            "year": "RB 2022",
-            "bibtex": "@article{godoy_chatkin_rodrigues_forte_marchiori_gavenski_barros_hochhegger_9999,  title={Artificial intelligence to predict the need for mechanical ventilation in cases of severe COVID-19},  ISSN={0100-3984},  url={https://doi.org/10.1590/0100-3984.2022.0049},  DOI={10.1590/0100-3984.2022.0049},  number={ahead},  journal={Radiologia Brasileira},  publisher={Publicação do Colégio Brasileiro de Radiologia e Diagnóstico por Imagem},  author={Godoy, Mariana Frizzo de and Chatkin, José Miguel and Rodrigues, Rosana Souza and Forte, Gabriele Carra and Marchiori, Edson and Gavenski, Nathan and Barros, Rodrigo Coelho and Hochhegger, Bruno},  year={9999} }",
+            "conference": "Radiologia Brasileira, vol. 56, no. 2",
+            "year": "RB 2023",
+            "bibtex": "@article{godoy2023artificial,\n\ttitle={Artificial Intelligence to Predict the Need for Mechanical Ventilation in Cases of Severe {COVID}-19},\n\tauthor={Godoy, Mariana Frizzo de and Chatkin, Jos{\\'e} Miguel and Rodrigues, Rosana Souza and Forte, Gabriele Carra and Marchiori, Edson and Gavenski, Nathan and Barros, Rodrigo Coelho and Hochhegger, Bruno},\n\tjournal={Radiologia Brasileira},\n\tvolume={56},\n\tnumber={2},\n\tpages={81--85},\n\tyear={2023},\n\tdoi={10.1590/0100-3984.2022.0049}\n}",
             "pdf": "https://www.scielo.br/j/rb/a/7p57PrnLjHH7yBdj9mH7vHD/?lang=en",
             "github": "",
             "tags": ["deep learning", "journal", "COVID"]
@@ -158,7 +194,7 @@
             "github": "",
             "tags": ["imitation learning", "reinforcement learning", "self-supervised learning", "thesis"]
         }, {
-            "title": "Object-Based Goal Recognition UsingReal-World Data",
+            "title": "Object-Based Goal Recognition Using Real-World Data",
             "authors": "Granada, Roger; Monteiro, Juarez; Gavenski, Nathan; and Meneguzzi, Felipe",
             "conference": "In Proceedings of the 19th Mexican International Conference on Artificial Intelligence",
             "year": "MICAI 2020",
@@ -182,7 +218,7 @@
             "pdf": "https://arxiv.org/pdf/2004.13529.pdf",
             "github": "https://github.com/NathanGavenski/ABCO" 
         }, {
-            "title": "Attention-based 3D Object Reconstructionfrom a Single Image",
+            "title": "Attention-based 3D Object Reconstruction from a Single Image",
             "authors": "Salvi, Andrey; Gavenski, Nathan; Pooch, Eduardo; Tasoniero, Felipe; and Barros, Rodrigo C.",
             "conference": "In Proceedings of the 33rd International Joint Conference on Neural Networks",
             "year": "IJCNN 2020",

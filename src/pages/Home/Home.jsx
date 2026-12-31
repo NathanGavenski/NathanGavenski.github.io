@@ -24,9 +24,14 @@ function template() {
       <Row className="content">
         <Col className="text" lg={8}>
           <p>
-            I'm a Computer Science PhD student at <a className="profile-link uni" href="https://www.kcl.ac.uk/" target="_blank" rel="noreferrer">King's College London</a>. <br />
-            Currently, I'm a part of the <a className="lab" href="https://safeandtrustedai.org/" target="_blank" rel="noreferrer">STAI</a> centre for Doctoral Training. <br />
+            I'm a Postdoctoral Research Associate at <a className="profile-link uni" href="https://www.kcl.ac.uk/" target="_blank" rel="noreferrer">King's College London</a>, working on the AI4SOCIAL+ project. <br />
+            I'm also completing my PhD in Computer Science at the <a className="lab" href="https://safeandtrustedai.org/" target="_blank" rel="noreferrer">STAI</a> Centre for Doctoral Training. <br />
             My research interests are <span className="research-field">Imitation Learning</span>, <span className="research-field">Multi-agent Systems</span> and <span className="research-field">Machine Learning</span> <br />
+          </p>
+
+          <p>
+            My research addresses a fundamental limitation of imitation learning: agents trained to replicate expert behaviour typically fail when deployed beyond their training conditions.
+            I develop methods that enable agents to generalise from observation alone, and I aim to extend these principles toward compositional and lifelong adaptability in sequential decision-making.
           </p>
 
           <p>

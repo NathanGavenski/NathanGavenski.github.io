@@ -151,23 +151,33 @@ function template() {
                             <p className="divider" />
                         </div>
                         <Award
+                            title="Impact Pathway Fund"
+                            year="2026"
+                            extra={["Research on Camera Trap Segmentation", "UKRI Centre for Doctoral Training in Safe and Trusted AI"]}
+                        />
+                        <Award
+                            title="Frontier AI Discovery Grant"
+                            year="2026"
+                            extra={["AgentGR: Formally Verified Goal Recognition through Bounded Rational Agent Architectures", "Co-wrote the proposal; PI: Prof. Felipe Meneguzzi", "UK Research and Innovation"]}
+                        />
+                        <Award
                             title="Nominated for the Outstanding Teaching Assistant Award"
                             year="2025"
                             extra="Department of Informatics, King's College London"
                         />
                         <Award
-                            title="Fully-funded PhD Studentship"
+                            title="Fully-funded International PhD Studentship"
                             year="2022"
-                            extra={["UKRI Centre for Doctoral Training in Safe and Trusted AI", "King's College London"]}
+                            extra={["4-year PhD Studentship in Generalisable Imitation Learning", "UKRI Centre for Doctoral Training in Safe and Trusted AI", "King's College London"]}
                         />
                         <Award
-                            title="Google Award for Inclusion Research Award"
+                            title="Google Award for Inclusion Research"
                             year="2022"
-                            extra={["With Prof. Rodrigo C. Barros", "Google Research"]}                       
+                            extra={["Bidirectional Neural Machine Translation for Brazilian Sign Language", "With Prof. Rodrigo C. Barros", "Google Research"]}
                         />
                         <Award
-                            title="Summa cum laude - Master's Dissertation"
-                            year="2019"
+                            title="Summa cum laude - MSc in Computer Science"
+                            year="2021"
                             extra="Pontifícia Universidade Católica do Rio Grande do Sul"
                         />
                     </div>
