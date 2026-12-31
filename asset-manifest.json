@@ -1,20 +1,42 @@
 {
   "files": {
-    "main.css": "/static/css/main.73a11c48.css",
-    "main.js": "/static/js/main.aca7cda4.js",
+    "main.css": "/static/css/main.62e56c3d.css",
+    "main.js": "/static/js/main.44d54e70.js",
     "static/js/833.c397346d.chunk.js": "/static/js/833.c397346d.chunk.js",
     "static/js/236.f2b65823.chunk.js": "/static/js/236.f2b65823.chunk.js",
     "static/js/453.4a7465a5.chunk.js": "/static/js/453.4a7465a5.chunk.js",
     "static/media/2025__AAMAS___UfO.pdf": "/static/media/2025__AAMAS___UfO.b7c333ab0043c950943d.pdf",
     "static/media/2025__AAMAS___CRL__Blue_Sky.pdf": "/static/media/2025__AAMAS___CRL__Blue_Sky.b7432e3f87b5368b1aa4.pdf",
+    "static/media/literata-latin-opsz-italic.woff2": "/static/media/literata-latin-opsz-italic.94e70daac12774d8a326.woff2",
+    "static/media/literata-latin-opsz-normal.woff2": "/static/media/literata-latin-opsz-normal.c1f9e26631a2e714c321.woff2",
+    "static/media/literata-latin-ext-opsz-italic.woff2": "/static/media/literata-latin-ext-opsz-italic.465e7f765d0bd4f8e534.woff2",
+    "static/media/literata-latin-ext-opsz-normal.woff2": "/static/media/literata-latin-ext-opsz-normal.d8aa13296d7f5b9938cb.woff2",
+    "static/media/literata-cyrillic-opsz-italic.woff2": "/static/media/literata-cyrillic-opsz-italic.db44d4e095400765b080.woff2",
+    "static/media/literata-cyrillic-opsz-normal.woff2": "/static/media/literata-cyrillic-opsz-normal.1a721acda4e95fc1ca00.woff2",
     "static/media/avatar.jpg": "/static/media/avatar.b02bc4e0e55d6691eec5.jpg",
+    "static/media/literata-greek-opsz-italic.woff2": "/static/media/literata-greek-opsz-italic.d473d0e3620027527e66.woff2",
+    "static/media/literata-greek-opsz-normal.woff2": "/static/media/literata-greek-opsz-normal.bb25f82e5ad84b27bdff.woff2",
+    "static/media/atkinson-hyperlegible-next-latin-wght-italic.woff2": "/static/media/atkinson-hyperlegible-next-latin-wght-italic.6bd37112fcaf86bd4771.woff2",
+    "static/media/atkinson-hyperlegible-next-latin-wght-normal.woff2": "/static/media/atkinson-hyperlegible-next-latin-wght-normal.4fd20b41a31a657afba1.woff2",
+    "static/media/literata-extra-opsz-italic.woff2": "/static/media/literata-extra-opsz-italic.5fef4d6e85c64eff7c7d.woff2",
+    "static/media/literata-extra-opsz-normal.woff2": "/static/media/literata-extra-opsz-normal.30dad3277b564d3ca6bd.woff2",
+    "static/media/literata-greek-ext-opsz-italic.woff2": "/static/media/literata-greek-ext-opsz-italic.046e03323a5c6b9e704c.woff2",
+    "static/media/literata-vietnamese-opsz-normal.woff2": "/static/media/literata-vietnamese-opsz-normal.83d28d315f8890b2a13b.woff2",
+    "static/media/literata-greek-ext-opsz-normal.woff2": "/static/media/literata-greek-ext-opsz-normal.526f1f07fdb6e32577c2.woff2",
+    "static/media/literata-cyrillic-ext-opsz-normal.woff2": "/static/media/literata-cyrillic-ext-opsz-normal.8c06fec1ecc04db3f50a.woff2",
+    "static/media/literata-vietnamese-opsz-italic.woff2": "/static/media/literata-vietnamese-opsz-italic.6086f7845cf61fa50048.woff2",
+    "static/media/literata-cyrillic-ext-opsz-italic.woff2": "/static/media/literata-cyrillic-ext-opsz-italic.0f0dbdf028a23bdeb63b.woff2",
+    "static/media/atkinson-hyperlegible-next-latin-ext-wght-italic.woff2": "/static/media/atkinson-hyperlegible-next-latin-ext-wght-italic.3c8d91c7e88a25f4325e.woff2",
+    "static/media/atkinson-hyperlegible-next-latin-ext-wght-normal.woff2": "/static/media/atkinson-hyperlegible-next-latin-ext-wght-normal.444174dadb1f7d8d8d88.woff2",
+    "static/media/atkinson-hyperlegible-next-extra-wght-italic.woff2": "/static/media/atkinson-hyperlegible-next-extra-wght-italic.279e263497501428a91f.woff2",
+    "static/media/atkinson-hyperlegible-next-extra-wght-normal.woff2": "/static/media/atkinson-hyperlegible-next-extra-wght-normal.db5bff87629abddf6a4f.woff2",
     "index.html": "/index.html",
-    "main.73a11c48.css.map": "/static/css/main.73a11c48.css.map",
-    "main.aca7cda4.js.map": "/static/js/main.aca7cda4.js.map",
+    "main.62e56c3d.css.map": "/static/css/main.62e56c3d.css.map",
+    "main.44d54e70.js.map": "/static/js/main.44d54e70.js.map",
     "453.4a7465a5.chunk.js.map": "/static/js/453.4a7465a5.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.73a11c48.css",
-    "static/js/main.aca7cda4.js"
+    "static/css/main.62e56c3d.css",
+    "static/js/main.44d54e70.js"
   ]
 }
