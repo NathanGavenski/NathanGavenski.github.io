@@ -1,47 +1,126 @@
-.publications {
-    margin-top: 3rem;
+.publications-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
 
-    .greetings {
-        display: flex;
+.search {
+  position: relative;
+  flex: 1 1 22rem;
+  max-width: 34rem;
 
-        .col {
-            display: flex;
+  input {
+    width: 100%;
+    min-height: 2.9rem;
+    padding: 0.5rem 1rem 0.5rem 2.6rem;
+    font: inherit;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 0.4rem;
 
-            .emoji {
-                margin-right: 1rem;
-            }
-
-            .emoji, .title {
-                font-size: 2.5rem;
-            }
-
-            .subtitle {
-                font-size: 1rem;
-            }
-        }
+    &::placeholder {
+      color: var(--muted);
     }
 
-    .list {
-        margin-top: 1rem;
+    &:hover {
+      border-color: var(--muted);
     }
 
-    .bold {
-        font-weight: bold;
-        margin: 0 5px;
+    &:focus-visible {
+      outline-offset: 0;
+      border-color: var(--focus);
+    }
+  }
+}
+
+.search__icon {
+  position: absolute;
+  left: 0.95rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.5rem;
+    padding: 0 0.85rem;
+    font: inherit;
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    cursor: pointer;
+
+    &:hover {
+      border-color: var(--teal);
     }
 
-    #searchPlaceholder {
-        margin-left: 1rem;
-        color: #1C1E21 !important;
+    &[aria-pressed='true'] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--paper);
+    }
+  }
+}
 
-        #searchIcon {
-            margin-right: .5rem;
-        }
-    }
-    .divider {
-        background-color: unset;
-        opacity: 0.5;
-        width: 100%;
-        margin-top: 1rem;
-    }
+.filters__count {
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.75;
+}
+
+.publications-count {
+  margin-top: 1.25rem;
+  color: var(--muted);
+}
+
+.publications-empty {
+  padding-block: 2.5rem;
+
+  p {
+    margin-bottom: 1rem;
+  }
+}
+
+// The year sits in the left column, like the dates on the Experience page.
+.year-group {
+  display: grid;
+  grid-template-columns: var(--year-column) minmax(0, 1fr);
+  gap: 0 1.5rem;
+  margin-top: 2rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--rule);
+}
+
+.year-group__year {
+  font-size: 1.75rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  line-height: 1.1;
+}
+
+// One column on laptops; on wide monitors the papers of a year sit side by side.
+.year-group__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 38rem), 1fr));
+  gap: 1.75rem 3.5rem;
+}
+
+@media (max-width: 40rem) {
+  .year-group {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
 }

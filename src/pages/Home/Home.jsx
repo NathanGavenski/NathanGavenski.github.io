@@ -1,70 +1,80 @@
 import "./Home.scss";
 import React from "react";
+import { Link } from "react-router-dom";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
+import { faGraduationCap, faEnvelope } from "@fortawesome/free-solid-svg-icons";
 
-import { Col, Row } from 'react-bootstrap';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faGithub, faTwitter, faLinkedin } from '@fortawesome/free-brands-svg-icons';
-import { faGraduationCap, faEnvelope } from '@fortawesome/free-solid-svg-icons'
+import avatar from "../../assets/avatar.jpg";
+import TrajectoryFigure from "../../components/TrajectoryFigure";
+import Publication from "../../components/Publication";
 
-import avatar from '../../assets/avatar.jpg';
+const contacts = [
+  { label: "Email", href: "mailto:nathan.schneider_gavenski@kcl.ac.uk", icon: faEnvelope },
+  { label: "Google Scholar", href: "https://scholar.google.com/citations?user=hX9WqxUAAAAJ", icon: faGraduationCap },
+  { label: "GitHub", href: "https://github.com/NathanGavenski", icon: faGithub },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/nathan-gavenski-87196449/", icon: faLinkedin },
+];
 
-function template() {
+function template({ t, copy, selected, total }) {
   return (
     <div className="home">
-      <Row className="greetings">
-        <Col className="col">
-          <span className="emoji" role="img" aria-label="waving-hand">👋</span>
-          <div className="text">
-            <h1 className="title"> Hi there, </h1>
-            <h2 className="subtitle"> It's nice to meet you! </h2>
-          </div>
-        </Col>
-      </Row>
+      <section className="container hero" aria-labelledby="hero-name">
+        <div className="hero__text">
+          <h1 id="hero-name" className="hero__name">Nathan Gavenski</h1>
+          <p className="hero__lead">{copy.lead}</p>
+        </div>
+        <div className="hero__portrait">
+          <img src={avatar} alt={t("home.avatarAlt")} width="240" height="300" />
+        </div>
+      </section>
 
-      <Row className="content">
-        <Col className="text" lg={8}>
-          <p>
-            I'm a Postdoctoral Research Associate at <a className="profile-link uni" href="https://www.kcl.ac.uk/" target="_blank" rel="noreferrer">King's College London</a>, working on the AI4SOCIAL+ project. <br />
-            I'm also completing my PhD in Computer Science at the <a className="lab" href="https://safeandtrustedai.org/" target="_blank" rel="noreferrer">STAI</a> Centre for Doctoral Training. <br />
-            My research interests are <span className="research-field">Imitation Learning</span>, <span className="research-field">Multi-agent Systems</span> and <span className="research-field">Machine Learning</span> <br />
-          </p>
+      <div className="container">
+        <TrajectoryFigure />
+      </div>
 
-          <p>
-            My research addresses a fundamental limitation of imitation learning: agents trained to replicate expert behaviour typically fail when deployed beyond their training conditions.
-            I develop methods that enable agents to generalise from observation alone, and I aim to extend these principles toward compositional and lifelong adaptability in sequential decision-making.
-          </p>
+      <div className="container home__about">
+        <div className="home__bio">
+          {copy.about.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
 
-          <p>
-            Before working with research I was a software developer at ADP Brazil Labs, and a Quality Analyst at IBM.<br />
-          </p>
-          <p>
-            I am a fan of photography, reading, traveling, and music. <br />
-            Feel free to get in touch using any of the links below.
-          </p>
-          <div className="socials">
-            <a href="mailto:nathan.schneider_gavenski@kcl.ac.uk" target="_blank" rel="noreferrer">
-              <FontAwesomeIcon icon={faEnvelope} className="icons" size="2x" />
-            </a>
-            <a href="https://twitter.com/NGavenski" target="_blank" rel="noreferrer">
-              <FontAwesomeIcon icon={faTwitter} className="icons" size="2x" />
-            </a>
-            <a href="https://www.linkedin.com/in/nathan-gavenski-87196449/" target="_blank" rel="noreferrer">
-              <FontAwesomeIcon icon={faLinkedin} className="icons" size="2x" />
-            </a>
-            <a href="https://github.com/NathanGavenski" target="_blank" rel="noreferrer">
-              <FontAwesomeIcon icon={faGithub} className="icons" size="2x" />
-            </a>
-            <a href="https://scholar.google.com.br/citations?user=hX9WqxUAAAAJ" target="_blank" rel="noreferrer">
-              <FontAwesomeIcon icon={faGraduationCap} className="icons" size="2x" />
-            </a>
-          </div>
-        </Col>
-        <Col className="image" lg={4}>
-          <img className="avatar rounded-circle" src={avatar} alt="Avatar" />
-        </Col>
-      </Row>
+          <h2 className="visually-hidden">{t("home.contact")}</h2>
+          <ul className="contacts">
+            {contacts.map((contact) => (
+              <li key={contact.label}>
+                <a
+                  href={contact.href}
+                  target={contact.href.startsWith("mailto:") ? undefined : "_blank"}
+                  rel="noreferrer"
+                >
+                  <FontAwesomeIcon icon={contact.icon} fixedWidth aria-hidden="true" />
+                  <span>{contact.label}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <aside className="home__interests" aria-labelledby="interests-title">
+          <h2 id="interests-title">{t("home.interests")}</h2>
+          <ul>
+            {copy.interests.map((interest) => <li key={interest}>{interest}</li>)}
+          </ul>
+        </aside>
+      </div>
+
+      <section className="container home__selected" aria-labelledby="selected-title">
+        <h2 id="selected-title" className="section-title">{t("home.selected")}</h2>
+        <ol className="home__publications">
+          {selected.map((publication) => (
+            <li key={publication.title}>
+              <Publication value={publication} level={3} />
+            </li>
+          ))}
+        </ol>
+        <Link className="button button--quiet" to="/publications">{t("home.allPublications", { n: total })}</Link>
+      </section>
     </div>
   );
-};
+}
 
 export default template;

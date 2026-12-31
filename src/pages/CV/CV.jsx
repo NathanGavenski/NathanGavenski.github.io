@@ -1,50 +1,22 @@
 import "./CV.scss";
 import React from "react";
-import { Row, Col, Button } from "react-bootstrap";
 
-import { ThemeContext } from '../../services/ThemeService';
-
-function template(cv_url, loading, download) {
-    return (
-        <ThemeContext.Consumer>
-            {({theme, toggleTheme}) =>
-            <div
-                className="cv" 
-                style={{
-                    "display": "flex",
-                    "flex-direction":"column",
-                    "height": "90vh"
-                    
-                }}>
-                <Row className="greetings">
-                    <Col className="col"> 
-                        <span className="emoji" role="img" aria-label="id">🪪</span>
-                        <h1 className="title"> My CV</h1>
-                    </Col>
-                    <Button
-                        className={"download"}
-                        variant={(theme === "light" ? "dark" : "light")}
-                        onClick={() => download()}
-                    >
-                        { loading ? "Downloading..." : "Download" }
-                    </Button>
-                </Row>
-                <Row style={{"flex-grow": "1"}}>
-                  <iframe
-                    src={cv_url}
-                    width="100%"
-                    height="100%"
-                    frameborder="0"
-                    title="cv"
-                  >
-                  </iframe>
-                    
-                </Row>
-            </div>
-        }
-        </ThemeContext.Consumer>
-    );
-};
+function template({ t, pdfUrl, viewerUrl }) {
+  return (
+    <div className="container cv-page">
+      <header className="page-header cv-page__header">
+        <div>
+          <h1>{t("cv.title")}</h1>
+          <p>{t("cv.intro")}</p>
+        </div>
+        <div className="cv-page__actions">
+          <a className="button" href={pdfUrl} download="Nathan-Gavenski-CV.pdf">{t("cv.download")}</a>
+          <a className="button button--quiet" href={viewerUrl} target="_blank" rel="noreferrer">{t("cv.open")}</a>
+        </div>
+      </header>
+      <iframe className="cv-page__frame" src={viewerUrl} title={t("cv.frame")} />
+    </div>
+  );
+}
 
 export default template;
-

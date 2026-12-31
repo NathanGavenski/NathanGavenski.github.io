@@ -1,35 +1,41 @@
 import React from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { ThemeContext } from "../../services/ThemeService";
-import PresentationView from "./Presentation.jsx";
+import template from "./Presentation.jsx";
+import { usePreferences, usePageTitle } from "../../services/PreferencesService";
 
 function Presentation() {
   const location = useLocation();
   const navigate = useNavigate();
-  const { theme } = React.useContext(ThemeContext);
-  const pub = location.state || {};
+  const { t } = usePreferences();
+  const publication = location.state || {};
+  const presentation = publication.presentation;
+  usePageTitle(publication.title || t("pub.slides"));
 
   const [slidesUrl, setSlidesUrl] = React.useState(null);
   const [copied, setCopied] = React.useState(false);
 
   React.useEffect(() => {
-    if (!pub.presentation?.slides) {
+    if (!presentation || !presentation.slides) {
       navigate("/publications");
       return;
     }
-    import(`../../assets/slides/${pub.presentation.slides}`)
+    import(`../../assets/slides/${presentation.slides}`)
       .then((module) => setSlidesUrl(module.default))
       .catch(() => navigate("/publications"));
-  }, [pub.presentation, navigate]);
+  }, [presentation, navigate]);
+
+  React.useEffect(() => {
+    if (!copied) return undefined;
+    const timer = window.setTimeout(() => setCopied(false), 2000);
+    return () => window.clearTimeout(timer);
+  }, [copied]);
 
   const copyBibtex = () => {
-    if (!pub.bibtex) return;
-    navigator.clipboard.writeText(pub.bibtex);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1000);
+    if (!publication.bibtex || !navigator.clipboard) return;
+    navigator.clipboard.writeText(publication.bibtex).then(() => setCopied(true)).catch(() => {});
   };
 
-  return PresentationView(pub, slidesUrl, copied, copyBibtex, theme);
+  return template({ t, publication, slidesUrl, copied, copyBibtex });
 }
 
 export default Presentation;

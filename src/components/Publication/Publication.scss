@@ -1,39 +1,59 @@
 .publication {
-    margin-top: 0.5rem;
-    margin-bottom: 0.5rem;
+  max-width: var(--measure);
+}
 
-    button {
-        all: unset;
-    }
+.publication__title {
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.35;
+  font-variation-settings: 'opsz' 24;
+  text-wrap: pretty;
+}
 
-    .title {
-        font-weight: bold;
-    }
+.publication__authors {
+  margin-top: 0.4rem;
 
-    .myself {
-        font-weight: bold;
-    }
+  strong {
+    font-weight: 700;
+  }
+}
 
-    .links {
-        display: flex;
-    }
+.publication__venue {
+  margin-top: 0.2rem;
+  color: var(--muted);
+}
 
-    .bibtex {
-        color: #0d6efd;
-        text-decoration: underline;
-        cursor: pointer;
+.publication__label {
+  font-weight: 700;
+  color: var(--ochre-text);
+  margin-right: 0.5rem;
+}
 
-        &:hover {
-            color: #0a58ca;
-        }
-    }
+.publication__conference {
+  font-style: italic;
+}
 
-    .slides-link {
-        color: #0d6efd;
-        text-decoration: underline;
+.publication__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin-top: 0.6rem;
+}
 
-        &:hover {
-            color: #0a58ca;
-        }
-    }
+.publication__copied {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  animation: copied-in 0.25s ease-out;
+}
+
+@keyframes copied-in {
+  from {
+    opacity: 0.2;
+    transform: translateY(2px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }

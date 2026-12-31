@@ -1,0 +1,98 @@
+// Dates sit in their own column so a reader can scan the timeline down the left edge.
+// On wide monitors a group's entries fill two columns, read left to right.
+.entries {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 38rem), 1fr));
+  column-gap: 3.5rem;
+}
+
+.entries > li .entry {
+  border-top: 1px solid var(--rule);
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: var(--year-column) minmax(0, 1fr);
+  gap: 0.25rem 1.5rem;
+  padding-block: 1.25rem;
+}
+
+// Literata's numerals: Atkinson's slashed zero reads oddly in years.
+.entry__years {
+  font-family: var(--font-serif);
+  color: var(--muted);
+  font-variant-numeric: lining-nums tabular-nums;
+  padding-top: 0.1rem;
+}
+
+.entry__body {
+  max-width: var(--measure);
+}
+
+.entry__title {
+  font-family: var(--font-sans);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.entry__place {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.entry__detail {
+  margin-top: 0.35rem;
+}
+
+.entry__note {
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+
+.entry__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 40rem) {
+  .entry {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .entry__years:empty {
+    display: none;
+  }
+}
+
+// Reviewing lists: name and years on one line each.
+.compact-list {
+  width: 100%;
+  max-width: calc(var(--year-column) + 1.5rem + var(--measure));
+  border-collapse: collapse;
+
+  th,
+  td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.6rem 0;
+    border-top: 1px solid var(--rule);
+    font-weight: 400;
+  }
+
+  tr:first-child th,
+  tr:first-child td {
+    border-top: 0;
+  }
+
+  td {
+    width: var(--year-column);
+    padding-right: 1.5rem;
+    font-family: var(--font-serif);
+    color: var(--muted);
+    font-variant-numeric: lining-nums tabular-nums;
+    white-space: nowrap;
+  }
+}

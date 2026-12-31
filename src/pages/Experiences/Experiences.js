@@ -1,10 +1,11 @@
-import React    from "react";
 import template from "./Experiences.jsx";
+import sections, { intro } from "../../content/experience";
+import { usePreferences, usePageTitle } from "../../services/PreferencesService";
 
-class Experiences extends React.Component {
-  render() {
-    return template.call(this);
-  }
+function Experiences() {
+  const { t, pick } = usePreferences();
+  usePageTitle(t("exp.title"));
+  return template({ t, pick, sections, intro });
 }
 
 export default Experiences;

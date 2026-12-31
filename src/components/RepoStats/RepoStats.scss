@@ -1,0 +1,38 @@
+.repo-stats {
+  margin-top: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.repo-stats__figures,
+.repo-stats__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.repo-stats__languages {
+  margin-top: 0.6rem;
+  max-width: 28rem;
+}
+
+.repo-stats__bar {
+  display: flex;
+  height: 0.4rem;
+  border-radius: 0.2rem;
+  overflow: hidden;
+  margin-bottom: 0.4rem;
+}
+
+.repo-stats__legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.repo-stats__swatch {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+}

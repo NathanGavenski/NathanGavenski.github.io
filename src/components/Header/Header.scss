@@ -1,0 +1,256 @@
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 700;
+  border-radius: 0.3rem;
+
+  &:focus {
+    top: 0.75rem;
+    color: var(--paper);
+  }
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+  transition: background-color 0.2s ease;
+}
+
+/* Always one line: when it doesn't fit, Header.js switches to the menu button. */
+.site-header__inner {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  min-height: 4rem;
+  padding-block: 0.5rem;
+}
+
+.brand {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover {
+    color: var(--ink);
+    text-decoration: none;
+  }
+}
+
+.brand,
+.prefs {
+  flex: none;
+}
+
+.site-menu {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  flex: 1 0 auto;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0 1.25rem;
+  white-space: nowrap;
+}
+
+.nav-link {
+  display: inline-block;
+  padding: 0.35rem 0;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+
+  &:hover {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom-color: var(--rule);
+  }
+
+  &[aria-current='page'] {
+    font-weight: 700;
+    border-bottom-color: var(--ochre);
+  }
+}
+
+.prefs {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+
+  button {
+    appearance: none;
+    font: inherit;
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid var(--rule);
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+    padding: 0 0.6rem;
+    cursor: pointer;
+
+    &:hover:not(:disabled) {
+      border-color: var(--teal);
+    }
+
+    &:disabled {
+      color: var(--muted);
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+  }
+}
+
+.prefs__group {
+  display: flex;
+
+  button {
+    border-radius: 0;
+
+    &:first-child {
+      border-radius: 0.4rem 0 0 0.4rem;
+    }
+
+    &:last-child {
+      border-radius: 0 0.4rem 0.4rem 0;
+    }
+
+    & + button {
+      margin-left: -1px;
+    }
+
+    &[aria-pressed='true'] {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+      position: relative;
+      z-index: 1;
+    }
+  }
+}
+
+.flag {
+  display: block;
+  width: 1.5rem;
+  height: 1rem;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px var(--rule);
+}
+
+// The flag of the language not in use is dimmed; the chosen one sits on the pressed button.
+.prefs__group button[lang] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &[aria-pressed='false'] .flag {
+    opacity: 0.6;
+  }
+
+  &:hover .flag {
+    opacity: 1;
+  }
+}
+
+.text-size {
+  font-weight: 700;
+}
+
+.text-size--down {
+  font-size: 0.875rem;
+}
+
+.text-size--up {
+  font-size: 1.125rem;
+}
+
+.text-size__value {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.875rem;
+  min-width: 3.5rem !important;
+}
+
+.prefs__theme {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% !important;
+  padding: 0 !important;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* When the header doesn't fit: navigation and settings fold into a menu. */
+.site-header--compact {
+  .site-header__inner {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    padding: 0 1rem;
+    font: inherit;
+    font-weight: 700;
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid var(--rule);
+    border-radius: 0.4rem;
+    cursor: pointer;
+  }
+
+  .site-menu {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.25rem;
+    padding: 0.5rem 0 1.25rem;
+
+    &.is-open {
+      display: flex;
+    }
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--rule);
+
+    &[aria-current='page'] {
+      border-bottom-color: var(--rule);
+      box-shadow: inset 3px 0 0 var(--ochre);
+      padding-left: 0.75rem;
+    }
+  }
+
+  .prefs {
+    margin-left: 0;
+    flex-wrap: wrap;
+  }
+}

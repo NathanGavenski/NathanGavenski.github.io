@@ -1,34 +1,14 @@
-import React    from "react";
 import template from "./CV.jsx";
+import { usePreferences, usePageTitle } from "../../services/PreferencesService";
 
-class Awards extends React.Component {
+// The CV is served from the master branch, so updating src/assets/CV.pdf there updates this page.
+const pdfUrl = "https://raw.githubusercontent.com/nathangavenski/nathangavenski.github.io/refs/heads/master/src/assets/CV.pdf";
+const viewerUrl = `https://mozilla.github.io/pdf.js/web/viewer.html?file=${pdfUrl}#pagemode=none&zoom=page-width`;
 
-    constructor() {
-        super();
-
-        let cv_url = "https://mozilla.github.io/pdf.js/web/viewer.html?file="
-        let github_url = "https://raw.githubusercontent.com/nathangavenski/nathangavenski.github.io/refs/heads/master/src/assets/CV.pdf"
-        cv_url += github_url + "#pagemode=none&zoom=page-width"
-
-        this.state = {
-            cv_url,
-            github_url,
-            loading: false
-        };
-    }
-
-    download = () => {
-        this.setState({loading: true});
-        const link = document.createElement("a");
-        link.href = this.state.github_url;
-        link.click();
-        this.setState({loading: false});
-    }
-
-    render = () => {
-        const {cv_url, loading} = this.state
-        return template(cv_url, loading, this.download);
-    }
+function CV() {
+  const { t } = usePreferences();
+  usePageTitle(t("cv.title"));
+  return template({ t, pdfUrl, viewerUrl });
 }
 
-export default Awards;
+export default CV;
